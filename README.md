@@ -193,6 +193,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-<p align="center">
-  🦆 - Don't you tell on me...
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:aabbff,50:aabbee,100:cceeff&text=🦆&section=footer&reversal=true&fontSize=22&fontAlign=50&fontColor=555555&textBg=false&fontAlignY=60">
