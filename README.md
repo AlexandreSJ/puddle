@@ -4,21 +4,11 @@
   <p>
     A lightweight REST API built with Go and the Gin framework, featuring automatic OpenAPI 3.1 documentation and a clean layered architecture. 
   </p>
-  <a href="https://go.dev/">
-    <img src="https://img.shields.io/badge/Go-1.26.2-00ADD8?style=flat-square&logo=go" alt="Go Version" />
-  </a>
-  <a href="https://github.com/gin-gonic/gin">
-    <img src="https://img.shields.io/badge/Gin-Framework-00ADD8?style=flat-square&logo=go" alt="Framework" />
-  </a>
-  <a href="LICENSE">
-    <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="License: MIT" />
-  </a>
-  <a href="https://swagger.io/specification/">
-    <img src="https://img.shields.io/badge/API-OpenAPI%203.1-green?style=flat-square" alt="API Docs" />
-  </a>
-  <a href="https://github.com/AlexandreSJ">
-    <img src="https://img.shields.io/badge/GitHub-AlexandreSJ-red?style=flat-square" alt="AlexandreSJ Github" />
-  </a>
+  <a href="https://go.dev/"><img src="https://img.shields.io/badge/Go-1.26.2-00ADD8?style=flat-square&logo=go" alt="Go Version" /></a>
+  <a href="https://github.com/gin-gonic/gin"><img src="https://img.shields.io/badge/Gin-Framework-00ADD8?style=flat-square&logo=go" alt="Framework" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="License: MIT" /></a>
+  <a href="https://swagger.io/specification/"><img src="https://img.shields.io/badge/API-OpenAPI%203.1-green?style=flat-square" alt="API Docs" /></a>
+  <a href="https://github.com/AlexandreSJ"><img src="https://img.shields.io/badge/GitHub-AlexandreSJ-red?style=flat-square" alt="AlexandreSJ Github" /></a>
 </div>
 
 <div align="center">
